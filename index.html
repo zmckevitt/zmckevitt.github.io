@@ -1,75 +1,60 @@
 <!DOCTYPE html>
-<html>
-    <meta name="viewport" content="device-width">
+<html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" type="text/css" href="style.css" />
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
         <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
         <link rel="manifest" href="favicon_io/site.webmanifest">
-		<title>Zack McKevitt</title>
-	</head>
+        <title>Zack McKevitt</title>
+    </head>
     <body>
-        <div>
-            <!-- Body -->
-            <div id="middle">
-                <div> 
-                <a href="/" style="color: black;padding-right:0.5em;">Home</a>
-                <a href="cv.pdf" style="color: black;padding-right:0.5em;">CV</a>
+        <main>
+            <header class="profile">
+                <img class="portrait" src="media/me.jpg" width="1070" height="1041" alt="Portrait of Zack McKevitt">
+                <div>
+                    <h1>Zack McKevitt</h1>
+                    <p class="role">Systems Software Engineer at Qualcomm</p>
+                    <nav class="profile-links" aria-label="Profiles and contact">
+                        <a href="https://github.com/zmckevitt">GitHub</a>
+                        <a href="https://linkedin.com/in/zack-mckevitt-933965101">LinkedIn</a>
+                        <a href="https://scholar.google.com/citations?user=mhhhOyAAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
+                    </nav>
                 </div>
-                <div class="grid-container">
-                    <div class="grid-child" style="height:60%">
-                        <h1 >Zack McKevitt</h1>
-                        <h3 style="font-weight:lighter;">Researcher at the University of Colorado Boulder</h3>
-                        <a href="https://github.com/zmckevitt"><img src="media/gh.png" style="width:2em;padding-right:10px;"></a>
-                        <a href="https://linkedin.com/in/zack-mckevitt-933965101"><img src="media/li.png" style="width:2em;padding-right:10px;"></a>
-                        <a href="https://scholar.google.com/citations?user=mhhhOyAAAAAJ&hl=en&oi=ao"><i class="ai ai-google-scholar" style="font-size: 2.5em; color:black; padding-right:10px"></i></a>
-                        <a href="mailto:zachary.mckevitt@colorado.edu"><img src="media/mail.png" style="width:2em;padding-right:10px;"></a>
-                    </div>
-                    <div class="grid-child" style="text-align: right;">
-                        <img src="media/me.jpg" id="mepic" style="width: 70%; margin-top:5%" class="rounded">
-                    </div>
-                </div>
-                <div id="line">
-                </div>
+            </header>
 
-                <p>I am a recent MS Computer Science graduate from the University of Colorado Boulder where I worked under the supervision of Professor Tamara Lehman in the Computer Architecture research group. I am broadly interested in computer systems and applications of security and privacy.</p>
+            <p>I am the primary developer and maintainer of the <a href="https://gitlab.freedesktop.org/mesa/mesa/-/tree/main/src/gallium/drivers/earthqaic">Earthqaic Mesa3D driver</a>, which enables OpenCL and Tensorflow Lite on Cloud AI 100 accelerators. I also regularly contribute upstream to the <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/accel/qaic">qaic accel driver</a> in the Linux kernel.</p>
+            <p>Before Qualcomm, I worked as a researcher in fault tolerant computer architecture and distributed operating systems at the University of Colorado Boulder. I also interned at VMware as a Member of Technical Staff in the Virtual Machine Monitor group.</p>
 
-                <p>I am currently employed as a researcher across two appointments:</p>
-                <ul>
-                    <li><b>Single Event Upset Protector (SEUP)</b><br>Faculty: Joseph Izraelevitz<br>In conjunction with: Sandia National Labs.</li>
-                    <li><b><a href="https://github.com/vmware-labs/node-replicated-kernel" style="color:dimgray">Node Replicated Kernel</a></b><br>Faculty: Eric Keller</li>
+            <p>I hold a BS and MS in Computer Science from CU Boulder.</p>
+
+            <section aria-labelledby="papers">
+                <h2 id="papers">Papers</h2>
+                <ul class="papers" role="list">
+                <li>
+                    <cite><a href="https://eric-keller.github.io/papers/2026/dinos_IPDPS2026.pdf">Dynamic NUMA-Aware Data Structure Replication</a></cite>
+                    <span>E. Hunhoff, <b>Z. McKevitt</b>, A. Bhardwaj, R. Achermann, G. Zellweger, M. Aguilera, E. Keller.</span>
+                    <span>IEEE International Parallel and Distributed Processing Symposium 2026</span>
+                </li>
+                <li>
+                    <cite><a href="https://dl.acm.org/doi/pdf/10.1145/3771775.3786272">SSMR: Statically Detecting Speculation Safe Memory Regions to Mitigate Transient Execution Attacks</a></cite>
+                    <span>A. T. Ishimwe, S. McDiarmid-Sterling, <b>Z. McKevitt</b>, T. S. Lehman.</span>
+                    <span>ACM International Conference on Compiler Construction 2026</span>
+                </li>
+                <li>
+                    <cite><a href="https://www.researchgate.net/profile/Riris-Bahar/publication/377861131_Baobab_Merkle_Tree_for_Efficient_Secure_Memory/links/65ca769c1bed776ae34cd464/Baobab-Merkle-Tree-for-Efficient-Secure-Memory.pdf">Baobab Merkle Tree for Efficient Secure Memory</a></cite>
+                    <span>S. Thomas, K. Workneh, AT. Ishimwe, <b>Z. McKevitt</b>, P. Curlin, R. Bahar, J. Izraelevitz, T. S. Lehman.</span>
+                    <span>IEEE Computer Architecture Letters, Jan 2024, pp 33-36.</span>
+                </li>
+                <li>
+                    <cite><a href="https://www.colorado.edu/faculty/lehmantamara/sites/default/files/attached-files/425400a265_1.pdf">SpecCheck: A Tool for Systematic Identification of Vulnerable Transient Execution in gem5</a></cite>
+                    <span><b>Z. McKevitt</b>, A. Trivedi and TS. Lehman.</span>
+                    <span>IEEE International Conference on Parallel Architectures and Compilation Techniques 2023</span>
+                </li>
                 </ul>
-
-                <p>During my MS, my research focus was on systematically identifying potential transient execution vulnerabilities in the gem5 simulator. The paper version of my thesis was presented at the International Conference on Parallel Architectures and Compilation Techniques (PACT) 2023.</p>
-
-                        <p>Before my MS, I also completed my BS in Computer Science at CU where my research was on using Recurrent Neural Networks for transient execution attack detection.</p>
-                <h2> Papers </h2>
-                <p>Thomas, S., Workneh, K., Ishimwe, A. T., <b>McKevitt, Z.</b>, Curlin, P., Bahar, R. I., ... & Lehman, T. (2024). Baobab Merkle Tree for Efficient Secure Memory. IEEE Computer Architecture Letters.</p>
-                <p><b>McKevitt, Z.</b>, Trivedi, A., & Lehman, T. S. (2023, October). SpecCheck: A Tool for Systematic Identification of Vulnerable Transient Execution in gem5. In 2023 32nd International Conference on Parallel Architectures and Compilation Techniques (PACT) (pp. 265-278). IEEE.</p> 
-            </div>
-        </div>
-
-        <!-- <div class="links">
-            <a href="https://github.com/zmckevitt"><img src="gh.png" style="width:40px;"></a>
-            <a href="https://linkedin.com/in/zack-mckevitt-933965101"><img src="li.png" style="width:40px;"></a>
-            <a href="mailto:zachary.mckevitt@colorado.edu"><img src="mail.png" style="width:40px;"></a>
-        </div> -->
-    <script>
-        var hasTouchScreen = false;
-        
-        if ("maxTouchPoints" in navigator) {
-            hasTouchScreen = navigator.maxTouchPoints > 0;
-        } 
-        
-        if (hasTouchScreen) {
-            // Device is likely mobile, so do stuff for mobile devices here.
-            document.getElementById("mepic").style.width = "60%";
-            // document.getElementById("mepic").style.marginTop = "10%";
-            document.getElementById("middle").style.width= "80%";
-            document.getElementById("middle").style.marginLeft= "10%";
-        }
-</script>
+            </section>
+        </main>
     </body>
 </html>

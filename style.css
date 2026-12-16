@@ -1,45 +1,113 @@
+:root {
+    color: #222;
+    background-color: #fafafa;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+}
+
 body {
     margin: 0;
-    padding: 0;
-    background-color: #fafafa;
-    font-family: 'Helvetica';
 }
 
-#middle {
-    display:block; 
-    margin-left:30%;
-    margin-top: 2%;
-    width: 40%;
+main {
+    max-width: 44rem;
+    margin-inline: auto;
+    padding: clamp(1.5rem, 6vw, 4rem) clamp(1rem, 5vw, 2rem);
 }
 
-.grid-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-gap: 20px;
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #d6d6d6;
+    margin-bottom: 1.5rem;
+}
+
+.portrait {
+    display: block;
+    width: clamp(8rem, 28vw, 12rem);
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.625rem;
+}
+
+h1,
+h2 {
+    margin: 0;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    letter-spacing: -0.025em;
+}
+
+h2 {
+    font-size: 1.5rem;
 }
 
 p {
-    word-break: normal;
+    margin: 0 0 1rem;
 }
 
-img.rounded {
-    object-fit: cover;
-    border-radius: 10%;
+.role {
+    margin: 0.375rem 0 0.75rem;
+    color: #555;
 }
 
-.links {
-    position: fixed;
-    left: 50%;
-    bottom: 20px;
-    transform: translate(-50%, -50%);
-    margin: 0 auto;
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    font-size: 0.9375rem;
 }
 
-#line{
-    margin: 4pt;
-    border-bottom-style: solid;
-    border-bottom-width: 1px;
-    border-bottom-color: #919191;
-    width: 100%;
+.profile-links a {
+    color: inherit;
+    padding-block: 0.25rem;
+    text-underline-offset: 0.2em;
 }
 
+.profile-links a:hover {
+    text-decoration-thickness: 2px;
+}
+
+.profile-links a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+section {
+    margin-top: 2rem;
+}
+
+.papers {
+    display: grid;
+    gap: 1rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.papers cite {
+    display: block;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.papers span {
+    display: block;
+    font-size: 0.9375rem;
+    color: #555;
+}
+
+@media (max-width: 32rem) {
+    .profile {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
